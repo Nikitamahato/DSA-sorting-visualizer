@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nikita's Sorting Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>DSA Sorting Algorithm Visualizer</h1>
+
+  <div class="controls">
+    <button onclick="generateArray()">New Array</button>
+
+    <select id="algo">
+      <option value="bubble">Bubble Sort</option>
+      <option value="selection">Selection Sort</option>
+      <option value="insertion">Insertion Sort</option>
+    </select>
+
+    <label>Speed:</label>
+    <input type="range" id="speed" min="10" max="300" value="100">
+    
+    <button onclick="startSorting()">Start</button>
+  </div>
+
+  <div id="array-container"></div>
+
+
+
+  <div class="controls">
+  <!-- buttons, dropdown, slider -->
+</div>
+
+<p id="complexity">Time Complexity: -</p>  
+
+<p class="note">Learning DSA visually makes it easier✨</p>
+
+<div id="array-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
